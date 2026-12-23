@@ -147,6 +147,12 @@ smart_atc.scheduleDelay = func(sec, fn) {
 
 smart_atc.toggleLang = func {
     smart_atc.lang = (smart_atc.lang == "fr") ? "en" : "fr";
+    if (smart_atc.phase == "GATE") {
+        smart_atc.lastMsg = smart_atc.tr(
+            "Bienvenue sur SmartATC IFR. Demandez la clairance et le demarrage.",
+            "Welcome to SmartATC IFR. Request clearance and engine start."
+        );
+    }
     smart_atc.lastButtonsSig = "";
     smart_atc.updateUI(1);
 };

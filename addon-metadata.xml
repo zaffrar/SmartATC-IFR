@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+  <meta>
+    <file-type type="string">FlightGear add-on metadata</file-type>
+    <format-version type="int">1</format-version>
+  </meta>
+
+  <addon>
+    <identifier type="string">org.flightgear.addons.smartatcifr</identifier>
+    <name type="string">SmartATC IFR</name>
+    <version type="string">2.1.0</version>
+    <short-description type="string">Smart bilingual IFR Air Traffic Control for FlightGear</short-description>
+    <long-description type="string">Context-aware IFR ATC addon (English / French) with automatic phase detection, step climbs, TOD calculation, wind runway advisory, and modern Canvas UI.</long-description>
+    <min-FG-version type="string">2020.3.0</min-FG-version>
+    <max-FG-version type="string">none</max-FG-version>
+  </addon>
+</PropertyList>

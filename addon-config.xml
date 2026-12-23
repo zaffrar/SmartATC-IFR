@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PropertyList>
+  <addons>
+    <by-id>
+      <org.flightgear.addons.smartatcifr>
+        <addon-devel>
+        </addon-devel>
+      </org.flightgear.addons.smartatcifr>
+    </by-id>
+  </addons>
+
+  <sim>
+    <menubar>
+      <default>
+        <menu n="92">
+          <label>SmartATC IFR</label>
+          <enabled type="bool">true</enabled>
+          <item>
+            <label>Open / Toggle ATC Window</label>
+            <binding>
+              <command>nasal</command>
+              <script>smart_atc.toggle();</script>
+            </binding>
+          </item>
+          <item>
+            <label>Switch Language (EN / FR)</label>
+            <binding>
+              <command>nasal</command>
+              <script>smart_atc.toggleLang();</script>
+            </binding>
+          </item>
+          <item>
+            <label>Reset Flight Session</label>
+            <binding>
+              <command>nasal</command>
+              <script>smart_atc.resetFlight();</script>
+            </binding>
+          </item>
+        </menu>
+      </default>
+    </menubar>
+  </sim>
+</PropertyList>

@@ -24,7 +24,7 @@ Lightweight, context-aware IFR ATC assistant for **FlightGear 2024.1** with inst
 
 ### Controls
 - Opens automatically `4 seconds` after loading into the cockpit.
-- Press `Ctrl + Shift + A` to reopen the window if closed.
+- Use **SmartATC IFR -> Ouvrir / Open SmartATC IFR** in the top menu bar to reopen the window if closed.
 - Click the top-right `FR | en` / `EN | fr` pill to switch language anytime.
 
 ---
@@ -49,7 +49,7 @@ Lightweight, context-aware IFR ATC assistant for **FlightGear 2024.1** with inst
 
 ### Commandes
 - Ouverture automatique `4 secondes` apres le chargement dans le cockpit.
-- Raccourci `Ctrl + Shift + A` pour rouvrir la fenetre.
+- Passez par **SmartATC IFR -> Ouvrir / Open SmartATC IFR** dans la barre de menu en haut pour rouvrir la fenetre.
 - Bouton `FR | en` / `EN | fr` en haut a droite pour changer de langue en direct.
 
 ---

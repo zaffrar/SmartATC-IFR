@@ -616,15 +616,6 @@ smart_atc.initialized = 1;
 smart_atc.refreshFlightPlan();
 smart_atc.mainTimer = maketimer(2.0, func { smart_atc.update(); });
 smart_atc.mainTimer.start();
-smart_atc.keyListener = setlistener("/devices/status/keyboard/event", func(n) {
-var key = n.getNode("key").getValue() or -1;
-var pressed = n.getNode("pressed").getValue() or 0;
-var ctrl = n.getNode("modifier/ctrl").getValue() or 0;
-var shift = n.getNode("modifier/shift").getValue() or 0;
-if (pressed and ctrl and shift and (key == 65 or key == 97 or key == 1)) {
-smart_atc.open();
-}
-}, 0, 0);
 smart_atc.autoOpenTimer = maketimer(4.0, func {
 smart_atc.autoOpenTimer.stop();
 smart_atc.autoOpenTimer = nil;
